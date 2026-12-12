@@ -1,0 +1,21 @@
+# ubisunt configuration
+# Copy to ~/.config/ubisunt/config.toml and customize with your own tools.
+#
+# Each [[tools]] entry supports:
+#   name         (required) Display name (also used as the default executable)
+#   command      (optional) Executable name on PATH, if different from `name`
+#   version_args (optional) Args to print the version (defaults to ["--version"])
+
+[[tools]]
+name = "git"
+
+[[tools]]
+name = "python3"
+
+[[tools]]
+name = "ripgrep"
+command = "rg"
+
+[[tools]]
+name = "tmux"
+version_args = ["-V"]
