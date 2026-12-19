@@ -76,7 +76,7 @@ For each tool in the config, `ubisunt`:
 
 **v1**
 
-- [ ] Read the tool list from a TOML config
+- [X] Read the tool list from a TOML config
 - [ ] Resolve the path of each tool
 - [ ] Detect and parse the version
 - [ ] Detect the source from the path
